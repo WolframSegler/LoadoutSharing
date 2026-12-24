@@ -2,9 +2,9 @@
 	"id":"wfg_loadout_sharing",
 	"name":"Loadout Sharing",
 	"author":"WolframSegler",
-	"version": "0.5.0",
+	"version": "1.0.0",
 	"description":"Allows copying and pasting ship variants from the clipboard.",
-	"gameVersion":"0.98.5a-RC4",
+	"gameVersion":"0.98.5a-RC10",
 	"utility": true,
 	"jars": [
         "jars/main/loadout_sharing.jar"
@@ -14,7 +14,7 @@
         {
             "id": "wfg_native_ui",
             "name": "NativeUI",
-			"version": "0.5.0"
+			"version": "0.5.3"
         }
     ]
 }

@@ -1,3 +1,7 @@
+version 1.0.0
+- Switched to NativeUI v0.5.3, previous versions won't work.
+- Added a forum image.
+
 version 0.5.0
 - Switched to NativeUI (formerly WrapUI) v0.5.0 and previous versions won't work.
 - Added the same buttons to the refit screen in the main menu.
