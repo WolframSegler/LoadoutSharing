@@ -1,3 +1,6 @@
+version 1.0.1
+- Fixed crash that occured when the settings menu was opened in the main menu
+
 version 1.0.0
 - Switched to NativeUI v0.5.3, previous versions won't work.
 - Added a forum image.

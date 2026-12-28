@@ -48,6 +48,7 @@ public final class TitleScreenRefitTabUIBuilder extends BaseEveryFrameCombatPlug
             target = child;
             break;
         }
+        if (target == null) return;
 
         final UIComponentAPI dialogContent = (UIComponentAPI) RolfLectionUtil.getMethodAndInvokeDirectly("getCurr", target);
         if (dialogContent == null) return;
@@ -61,7 +62,7 @@ public final class TitleScreenRefitTabUIBuilder extends BaseEveryFrameCombatPlug
     }
 
     private static final boolean isTargetSize(final UIComponentAPI comp, float w, float h) {
-        return Math.abs(comp.getPosition().getWidth() - w) <= 1f
-            && Math.abs(comp.getPosition().getHeight() - h) <= 1f;
+        return Math.abs(comp.getWidth() - w) <= 1f
+            && Math.abs(comp.getHeight() - h) <= 1f;
     }
 }
